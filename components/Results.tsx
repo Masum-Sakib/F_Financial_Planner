@@ -12,7 +12,14 @@ import { WarningsList } from "./WarningsList";
 
 /** Shown while the chart code loads. */
 function ChartsSkeleton() {
-  return <Card className="h-[380px] animate-pulse" />;
+  return (
+    <Card className="h-[380px] animate-pulse">
+      <div
+        className="h-full w-full rounded-xl bg-slate-100 dark:bg-slate-800"
+        aria-hidden="true"
+      />
+    </Card>
+  );
 }
 
 // Charts measure the screen, so they only render in the browser.
